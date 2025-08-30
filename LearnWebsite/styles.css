@@ -1,0 +1,80 @@
+body {
+    background-image: url('images/OIP.webp');
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-origin: initial;
+    backdrop-filter: blur(10px);
+    padding-bottom: 160px;
+    padding-top: 50px;
+    
+}
+
+ul {
+    font-family: sans-serif;
+    font-size: 15px;
+    font-style: italic;
+    font-weight: 100;
+    color: white;
+   
+}
+.DottedText {
+    background-color: blueviolet;
+    list-style-type: square;
+    width: 300px;
+    text-align: center;
+    border: 2px solid white;
+    border-radius: 10px;
+    margin-bottom: 20px auto;
+    margin: 20px auto;
+    padding: auto;
+
+}
+.AboutButton {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition-duration: 2s;
+}
+@keyframes colorChange {
+    0%   { background-color: blueviolet; }
+    50%  { background-color: #ff9800; }
+    100% { background-color: blueviolet; }
+}
+.clickhere {
+    background-color: blueviolet;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+    transition-duration: 2s;
+    animation: colorChange 2s infinite;
+
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    text-align: center;    
+    z-index: 100;
+    padding: 5px;
+
+}
